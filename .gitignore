@@ -1,0 +1,6 @@
+.idea
+obj/
+bin/
+.DS_STORE
+Folder.DotSettings.user
+dwp-ai.http
